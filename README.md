@@ -27,6 +27,7 @@ docs/                      DEMO.md (lab demo run sheet), EXPERIMENT_LOG.md
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+python reproduce.py                                    # tests + baseline check + final results
 python -m pytest -q                                    # checks
 python scripts/run_baseline.py                         # regenerates baseline results and figures (about 30 s)
 python scripts/subgroup_baseline.py                    # subgroup table and figure (a few seconds)
