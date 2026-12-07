@@ -1,0 +1,16 @@
+check,target,predictor,value
+phi correlation,Gender (male),Debtor,0.0533
+phi correlation,Gender (male),Tuition fees up to date,-0.0973
+phi correlation,Gender (male),Scholarship holder,-0.1685
+phi correlation,International,Debtor,0.0755
+phi correlation,International,Tuition fees up to date,-0.0422
+phi correlation,International,Scholarship holder,-0.0323
+phi correlation,Age >= 25,Debtor,0.1128
+phi correlation,Age >= 25,Tuition fees up to date,-0.2008
+phi correlation,Age >= 25,Scholarship holder,-0.1969
+ROC-AUC predicting attribute,Gender (male),financial variables only,0.5914
+ROC-AUC predicting attribute,Gender (male),all remaining features,0.7643
+ROC-AUC predicting attribute,International,financial variables only,0.5954
+ROC-AUC predicting attribute,International,all remaining features,0.7864
+ROC-AUC predicting attribute,Age >= 25,financial variables only,0.6429
+ROC-AUC predicting attribute,Age >= 25,all remaining features,0.9681

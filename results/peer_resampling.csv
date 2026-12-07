@@ -1,0 +1,9 @@
+model,variant,macro_F1_mean,macro_F1_sd,recall_Dropout,recall_Enrolled,recall_Graduate
+logreg,"no weights, no resampling",0.6301,0.0181,0.7434,0.2222,0.9171
+logreg,class weights (current choice),0.6732,0.0172,0.6862,0.5694,0.7849
+logreg,random oversampling,0.6672,0.0209,0.6854,0.5694,0.7707
+logreg,random undersampling,0.6625,0.0174,0.6708,0.5709,0.7698
+hgb,"no weights, no resampling",0.6537,0.0136,0.7194,0.3126,0.9077
+hgb,class weights (current choice),0.6775,0.0179,0.6694,0.5995,0.7898
+hgb,random oversampling,0.6701,0.0192,0.6846,0.5486,0.793
+hgb,random undersampling,0.6683,0.0172,0.6598,0.6094,0.7693
