@@ -3,7 +3,7 @@
 3-class supervised classification (Dropout / Enrolled / Graduate) on the UCI
 *Predict Students' Dropout and Academic Success* dataset (Realinho et al., 2022).
 
-**Status:** Milestone 5 (final experiments and analysis) - release `v0.5-results`. Earlier: baselines (`v0.3-baseline`), preliminary models (Milestone 4).
+**Status:** Complete!
 
 ## Structure
 ```
